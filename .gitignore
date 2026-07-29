@@ -1,0 +1,76 @@
+# -------------------------
+# Python cache & bytecode
+# -------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# -------------------------
+# Virtual environments
+# -------------------------
+venv/
+env/
+.venv/
+.env
+.venv.bak/
+ENV/
+
+# -------------------------
+# IDE / Editor metadata
+# -------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.workbuddy/
+
+# -------------------------
+# Project runtime outputs (generated at runtime, re-runnable)
+# -------------------------
+output/
+outputs/
+
+# -------------------------
+# Temporary / regenerable test fixtures
+# (test fixtures can be regenerated via semi_real_generator / test_data_generator)
+# -------------------------
+data/temp_test_data/
+
+# -------------------------
+# Model / weight temporary files
+# -------------------------
+*.tmp
+*.pt.tmp*
+*.pth.tmp*
+*.ckpt.tmp*
+
+# -------------------------
+# System / OS files
+# -------------------------
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# -------------------------
+# Logs
+# -------------------------
+*.log
+logs/
