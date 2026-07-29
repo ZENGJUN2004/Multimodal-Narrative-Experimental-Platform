@@ -43,6 +43,13 @@ ENV/
 .workbuddy/
 
 # -------------------------
+# Streamlit local secrets / credentials
+# (use Streamlit Community Cloud Secrets panel for production)
+# -------------------------
+.streamlit/secrets.toml
+.streamlit/config.toml
+
+# -------------------------
 # Project runtime outputs (generated at runtime, re-runnable)
 # -------------------------
 output/
